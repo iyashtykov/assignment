@@ -1,0 +1,117 @@
+{
+	"type": "llm-free-text",
+	"taskId": "llm-free-text-2296015585",
+	"source": {
+		"name": "LLM free text without AI feedback",
+		"showName": true,
+		"instructions": "What is the default indentation value in Python?\nIs indentation required in Python?",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Content",
+					"value": "llm"
+				},
+				{
+					"name": "Programming Language",
+					"value": "llm"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "llm",
+		"guidance": "Rationale",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"previewType": "NONE",
+		"points": 100,
+		"referenceAnswer": "What is the default indentation value in Python?\nIs indentation required in Python?",
+		"showPreliminaryAiFeedback": false,
+		"rubrics": [
+			{
+				"id": "default_indentation_knowledge",
+				"title": "Default Indentation Knowledge",
+				"description": "Demonstrates understanding of Python's default indentation convention. Student must identify that Python uses 4 spaces as the recommended default indentation.",
+				"points": 40,
+				"keyPoints": [
+					"4 spaces",
+					"PEP 8 standard",
+					"recommended default"
+				],
+				"synonyms": {
+					"4 spaces": [
+						"four spaces",
+						"4-space indentation"
+					],
+					"PEP 8 standard": [
+						"PEP8",
+						"Python Enhancement Proposal 8",
+						"style guide"
+					]
+				},
+				"misconceptions": [
+					"Python uses tabs by default",
+					"Python uses 2 spaces by default",
+					"Python uses 8 spaces by default"
+				]
+			},
+			{
+				"id": "indentation_requirement_understanding",
+				"title": "Indentation Requirement Understanding",
+				"description": "Correctly identifies that indentation is mandatory in Python for defining code blocks and structure. Student must state that indentation is required, not optional.",
+				"points": 40,
+				"keyPoints": [
+					"indentation is required",
+					"mandatory",
+					"defines code blocks",
+					"syntactically significant"
+				],
+				"synonyms": {
+					"defines code blocks": [
+						"determines code structure",
+						"creates code blocks",
+						"defines scope"
+					],
+					"indentation is required": [
+						"indentation is mandatory",
+						"indentation is necessary"
+					]
+				},
+				"misconceptions": [
+					"indentation is optional in Python",
+					"indentation is only for readability",
+					"Python ignores indentation"
+				]
+			},
+			{
+				"id": "technical_accuracy",
+				"title": "Technical Accuracy",
+				"description": "Provides technically accurate information about Python indentation without contradictions or errors. Responses should align with official Python documentation and standards.",
+				"points": 20,
+				"keyPoints": [
+					"consistent indentation",
+					"IndentationError",
+					"whitespace significance"
+				],
+				"synonyms": {
+					"IndentationError": [
+						"indentation error",
+						"syntax error from indentation"
+					],
+					"whitespace significance": [
+						"meaningful whitespace",
+						"significant whitespace"
+					]
+				},
+				"misconceptions": [
+					"mixing tabs and spaces is acceptable",
+					"indentation amount can vary within the same block",
+					"Python automatically fixes indentation"
+				]
+			}
+		]
+	}
+}
