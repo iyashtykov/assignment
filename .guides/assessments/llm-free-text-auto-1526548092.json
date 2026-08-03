@@ -1,0 +1,38 @@
+{
+	"type": "llm-free-text-auto",
+	"taskId": "llm-free-text-auto-1526548092",
+	"source": {
+		"name": "LLM free text autograde",
+		"showName": true,
+		"instructions": "What is the default indentation value in Python?\nIs indentation required in Python?",
+		"metadata": {
+			"tags": [],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"guidance": "Rationale",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"previewType": "NONE",
+		"points": 100,
+		"rubrics": [
+			{
+				"id": "criterion_1",
+				"title": "Default Indentation Value",
+				"description": "Student correctly identifies the default indentation value used in Python.",
+				"points": 50
+			},
+			{
+				"id": "criterion_2",
+				"title": "Indentation Requirement",
+				"description": "Student correctly states that indentation is required (mandatory) in Python and explains its role in defining code blocks.",
+				"points": 50
+			}
+		],
+		"referenceAnswer": "What is the default indentation value in Python?\nIs indentation required in Python?"
+	}
+}
