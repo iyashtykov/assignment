@@ -1,2 +1,5 @@
 ignore/assignmentignore_file
 ignore/authorassignmentignore_file
+code_tests_fails
+codio_freeze_code_example_files
+codio_solution_example_files
