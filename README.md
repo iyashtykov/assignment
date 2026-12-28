@@ -50,7 +50,7 @@ Before publishing, run `bash code_tests_to_fails.sh` in the terminal of the auth
 
 ## Autograde scripts
 
-Examples for the assignment setting that runs a script on completion. The grades are random, except for the two `fail` scripts.
+Examples for the assignment setting that runs a script on completion. The grades are random, except for the `fail` scripts. To try one without publishing: Education → Test Autograde Script.
 
 | Path | What it sends |
 |---|---|
@@ -58,7 +58,7 @@ Examples for the assignment setting that runs a script on completion. The grades
 | `.guides/scripts_v2` | grade and feedback in txt, md or html |
 | `.guides/scripts_v2/*_penalty.*` | the same and a penalty |
 | `.guides/scripts_v2_credit` | the same and extra credit |
-| `.guides/scripts_v2/grade_fail_example.py` | a grade above 100, to see the error |
+| `.guides/scripts_v2/grade_fail_example.py`, `.guides/scripts_v2_credit/grade_fail_example.py` | a grade above 100, to see the error |
 | `.guides/scripts_v2/script_fail_example.py` | no grade, the script fails |
 | `.guides/secure` | the same examples in the folder hidden from students |
 
