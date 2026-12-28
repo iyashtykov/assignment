@@ -17,7 +17,7 @@ On your own stack, install what you need:
 | jslint, jshint | Node.js, `jslint`, `jshint` |
 | ruby rspec, ruby style | Ruby, `rspec`, `rubocop` |
 | java junit, java style | JDK (`java`, `javac`), version 8 or newer |
-| LLM pages | LLM enabled for the organization and the course |
+| LLM pages | LLM enabled for the organization |
 | SPLICE | internet access in the browser, nothing in the stack |
 
 ## Pages
@@ -32,7 +32,7 @@ On your own stack, install what you need:
 | LLM free texts, LLM rubrics | LLM, some need teacher approval | see below |
 | LLM free text autograde | LLM | see below |
 | Parsons | Codio | solutions are in the instructions |
-| SPLICE | external page | press a score button, or solve the external exercise |
+| SPLICE | external page | press a score button |
 
 ### LLM answers
 

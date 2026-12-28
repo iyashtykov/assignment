@@ -2,7 +2,7 @@
 	"source": {
 		"name": "variable check grader",
 		"showName": true,
-		"instructions": "Construct a program that swaps the values of variables <code>x</code> and <code>y</code> using the\n              helper variable <code>tmp</code>. You can change the names of the variables (<span class=\"jsparson-toggle\"></span>)\n              by clicking them.<p><strong>Pass:</strong></p><pre>tmp = x\nx = y\ny = tmp</pre><p><strong>Fail:</strong> start with <code>x = y</code>.</p>",
+		"instructions": "<p>Construct a program that swaps the values of variables <code>x</code> and <code>y</code> using the\n              helper variable <code>tmp</code>. You can change the names of the variables (<span class=\"jsparson-toggle\"></span>)\n              by clicking them.</p><p><strong>Pass:</strong></p><pre>tmp = x\nx = y\ny = tmp</pre><p><strong>Fail:</strong> start with <code>x = y</code>.</p>",
 		"initial": "$$toggle::x::y::tmp$$ = $$toggle::x::y::tmp$$\n$$toggle::x::y::tmp$$ = $$toggle::x::y::tmp$$\n$$toggle::x::y::tmp$$ = $$toggle::x::y::tmp$$\n            ",
 		"options": "{\"vartests\":[{\"initcode\":\"x = 0\\ny=2\",\"code\":\"\",\"message\":\"Testing with initial variable values x = 0 and y = 2\",\"variables\":{\"x\":2}},{\"initcode\":\"x = 3\\ny=4\\n\",\"code\":\"\",\"message\":\"Testing with initial variable values x = 3 and y = 4\",\"variables\":{\"x\":4,\"y\":3}}],\"lang\":\"en\"}",
 		"grader": "2",

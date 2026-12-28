@@ -43,7 +43,7 @@
 			{
 				"id": "3",
 				"title": "Code Comments",
-				"description": "The code includes appropriate comments that explain the purpose of the program, functions, and complex logic. Comments should be meaningful, concise, and help readers understand the code's functionality without stating the obvious.",
+				"description": "The code includes appropriate comments that explain the purpose of the program, key sections, and any complex logic. Comments should be meaningful and help in understanding the code's functionality.",
 				"points": 25
 			},
 			{
@@ -56,7 +56,7 @@
 		"solutions": [
 			{
 				"path": "rubrics/rubrics.py",
-				"content": "#!/usr/bin/env python\n\nimport sys\n\n# print something\nprint(\"%s\" % \"test\")\n\nexit(0)"
+				"content": "#!/usr/bin/env python\n\nimport sys\n\n# Print the word \"test\" to the console, then exit with the success code 0\nprint(\"%s\" % \"test\")\n\nexit(0)"
 			}
 		]
 	}

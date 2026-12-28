@@ -2,8 +2,8 @@
 	"source": {
 		"name": "language translation grader 1",
 		"showName": true,
-		"instructions": "Construct code by reordering and indenting the lines.<p><strong>Pass:</strong></p><pre>for (int i=0;i&lt;3;i++) {\n  System.out.print(\"I \");\n  System.out.print(\"am \");\n  System.out.print(\"a Java program \");\n}</pre><p><strong>Fail:</strong> swap <code>\"I \"</code> and <code>\"am \"</code>.</p>",
-		"initial": "for (int i=0;i<3;i++) {\nSystem.out.print(\\\"I \\\");\nSystem.out.print(\\\"am \\\");\nSystem.out.print(\\\"a Java program \\\");\n}",
+		"instructions": "<p>Construct code by reordering and indenting the lines.</p><p><strong>Pass:</strong></p><pre>for (int i=0;i&lt;3;i++) {\n  System.out.print(\"I \");\n  System.out.print(\"am \");\n  System.out.print(\"a Java program \");\n}</pre><p><strong>Fail:</strong> swap <code>\"I \"</code> and <code>\"am \"</code>.</p>",
+		"initial": "for (int i=0;i<3;i++) {\nSystem.out.print(\"I \");\nSystem.out.print(\"am \");\nSystem.out.print(\"a Java program \");\n}",
 		"options": "{\"sortableId\":\"sortable\",\"max_wrong_lines\":1,\"exec_limit\":2500,\"can_indent\":true,\"x_indent\":50,\"lang\":\"en\",\"show_feedback\":true,\"executable_code\":\"for x in range(3):\\noutput += 'I '\\noutput += 'am '\\noutput += 'a Java program '\\npass\\n\",\"programmingLang\":\"java\",\"vartests\":[{\"message\":\"Testing...\",\"initcode\":\"output = ''\",\"code\":\"\",\"variables\":{\"output\":\"I am a Java program I am a Java program I am a Java program \"}}]}",
 		"grader": "4",
 		"metadata": {
