@@ -2,7 +2,7 @@
 	"source": {
 		"name": "standard partial arguments count",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "`code_tests/standard_partial_argumentscount.py` must print the number of arguments, the script name counts too.\n\n- **Pass:** uncomment `total = len(sys.argv)`.\n- **Partial:** as is, 2 of 5 cases (40%).\n- **Fail:** uncomment the last `print`.",
 		"command": "python code_tests/standard_partial_argumentscount.py",
 		"preExecuteCommand": "",
 		"options": {
@@ -63,19 +63,19 @@
 			{
 				"arguments": "1 2 3 4 5",
 				"input": "",
-				"output": "10",
+				"output": "6",
 				"showFeedback": false,
 				"feedback": ""
 			},
 			{
 				"arguments": "1",
 				"input": "",
-				"output": "4",
+				"output": "2",
 				"showFeedback": false,
 				"feedback": ""
 			},
 			{
-				"arguments": "1",
+				"arguments": "a b c",
 				"input": "",
 				"output": "4",
 				"showFeedback": false,

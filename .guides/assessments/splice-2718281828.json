@@ -1,0 +1,20 @@
+{
+	"type": "splice",
+	"taskId": "splice-2718281828",
+	"source": {
+		"name": "SPLICE score buttons",
+		"showName": true,
+		"instructions": "A minimal SPLICE page from this repository (`splice/index.html`). Each button sends a score.\n\n- **Pass:** `100%`.\n- **Partial:** `50%`.\n- **Fail:** `0%`.",
+		"url": "https://iyashtykov.github.io/assignment/splice/",
+		"metadata": {
+			"tags": [],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	}
+}

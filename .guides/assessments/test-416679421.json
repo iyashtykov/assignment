@@ -2,7 +2,7 @@
 	"source": {
 		"name": "python style one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "pycodestyle checks `code_tests/pythonfolder/pythonstyleok1.py`.\n\n- **Pass:** as is.\n- **Fail:** add two spaces before `import`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"style\",\"files\":[\"code_tests/pythonfolder/pythonstyleok1.py\"],\"maxPoints\":100,\"timeout\":300}",
 		"timeoutSeconds": 300,

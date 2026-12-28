@@ -21,14 +21,14 @@
 		},
 		"bloomsObjectiveLevel": "1",
 		"learningObjectives": "llm",
-		"guidance": "Rationale",
+		"guidance": "LLM verdicts can differ between runs. Sample answers:\n\n- **Pass:** Python uses 4 spaces per indentation level (PEP 8). Indentation is required: it defines code blocks, and wrong indentation raises IndentationError.\n- **Partial:** The default is 4 spaces.\n- **Fail:** Python uses tabs and indentation is optional.",
 		"showGuidanceAfterResponseOption": {
 			"type": "Always"
 		},
 		"maxAttemptsCount": 0,
 		"previewType": "NONE",
 		"points": 100,
-		"referenceAnswer": "What is the default indentation value in Python?\nIs indentation required in Python?",
+		"referenceAnswer": "Python uses 4 spaces per indentation level (PEP 8). Indentation is required: it defines code blocks, and wrong indentation raises IndentationError.",
 		"showPreliminaryAiFeedback": false,
 		"rubrics": [
 			{

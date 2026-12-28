@@ -2,7 +2,7 @@
 	"source": {
 		"name": "free text auto partial v1 (plain text - no preview)",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The script uses your answer as the score, so type a number. No preview.\n\n- **Pass:** `100`.\n- **Partial:** `50`.\n- **Fail:** `0`, or any text that is not a number.",
 		"command": "python free_text_autograde/freetextauto_partial_v1.py",
 		"timeoutSeconds": 40,
 		"metadata": {

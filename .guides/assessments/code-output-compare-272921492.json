@@ -2,7 +2,7 @@
 	"source": {
 		"name": "standard code test all symbols in output",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "`code_tests/allsymbols.py` must print the line with letters and special symbols.\n\n- **Pass:** as is.\n- **Fail:** uncomment the last `print`.",
 		"command": "python code_tests/allsymbols.py",
 		"preExecuteCommand": "sleep 1",
 		"options": {

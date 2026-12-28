@@ -2,10 +2,10 @@
 
 import sys
 
-total = len(sys.argv)
+# Wrong on purpose: the number is fixed.
+total = 4
+# total = len(sys.argv)
 
-print ("%d" % total)
+print(total)
 
-print ("%s" % "test standard")
-
-
+print("test")

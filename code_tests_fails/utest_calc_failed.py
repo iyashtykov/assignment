@@ -1,5 +1,5 @@
 import unittest
-import calc
+from . import calc
  
 class CalcTest(unittest.TestCase):
     def test_add(self):

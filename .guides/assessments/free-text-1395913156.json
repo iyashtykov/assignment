@@ -2,7 +2,7 @@
 	"source": {
 		"name": "free text simple (plain text - no preview)",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The teacher grades it. Any text, no preview. The teacher gives all points or 0.",
 		"metadata": {
 			"tags": [
 				{
@@ -18,9 +18,7 @@
 					"value": "any"
 				}
 			],
-			"files": [
-				"file.js"
-			],
+			"files": [],
 			"opened": []
 		},
 		"bloomsObjectiveLevel": "2",

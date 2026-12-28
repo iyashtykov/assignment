@@ -4,7 +4,7 @@
 	"source": {
 		"name": "LLM rubric autograde",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Write a Python program that prints `test`. Use `rubrics/rubrics.py`.",
 		"metadata": {
 			"tags": [],
 			"files": [
@@ -20,7 +20,7 @@
 		},
 		"bloomsObjectiveLevel": "",
 		"learningObjectives": "",
-		"guidance": "**Rationale**",
+		"guidance": "LLM verdicts can differ between runs. Edit `rubrics/rubrics.py`:\n\n- **Pass:** as is.\n- **Partial:** delete the comment.\n- **Fail:** replace the code with `x=1;print( \"wrong\" )`.",
 		"showGuidanceAfterResponseOption": {
 			"type": "Always"
 		},

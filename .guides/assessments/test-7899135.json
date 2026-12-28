@@ -2,7 +2,7 @@
 	"source": {
 		"name": "python unit test one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Unit tests check `code_tests/calc.py`.\n\n- **Pass:** as is.\n- **Fail:** change `a + b` to `a - b` in `calc.py`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"unittest\",\"files\":[\"code_tests/utest_calc_ok.py\"],\"maxPoints\":100,\"timeout\":300,\"executable\":\"python\",\"pythonwd\":\"\",\"partialPoints\":false}",
 		"timeoutSeconds": 300,

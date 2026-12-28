@@ -2,7 +2,7 @@
 	"source": {
 		"name": "ruby style one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "RuboCop checks `code_tests/rubyfolder/rubystyleok1.rb`.\n\n- **Pass:** as is.\n- **Fail:** delete the first line.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"ruby\",\"subtype\":\"style\",\"files\":[\"code_tests/rubyfolder/rubystyleok1.rb\"],\"maxPoints\":100,\"timeout\":300}",
 		"timeoutSeconds": 300,

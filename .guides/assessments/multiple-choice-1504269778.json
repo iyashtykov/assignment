@@ -2,7 +2,7 @@
 	"source": {
 		"name": "multichoice multiple response partial",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Select all correct options. Each option left in the right state gives 20%, the order is random.\n\n- **Pass:** both `correct answer` options.\n- **Partial:** only one `correct answer` (80%).\n- **Fail:** only the three `incorrect answer` options (0%).",
 		"multipleResponse": true,
 		"isRandomized": true,
 		"answers": [

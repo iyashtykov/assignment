@@ -2,7 +2,7 @@
 	"source": {
 		"name": "standard code test arguments count in output",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "`code_tests/argumentscount.py` must print the number of arguments, the script name counts too.\n\n- **Pass:** as is.\n- **Fail:** uncomment the last `print`.",
 		"command": "python code_tests/argumentscount.py",
 		"preExecuteCommand": "sleep 1",
 		"options": {

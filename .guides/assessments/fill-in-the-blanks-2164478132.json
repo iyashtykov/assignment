@@ -2,7 +2,7 @@
 	"source": {
 		"name": "fib oneOf do not show possible values",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Each blank accepts any of 4 values, the quotes are optional. Type the values.\n\n- **Pass:** `place1`, `value1`.\n- **Fail:** `value1`, `place1`.",
 		"showValues": false,
 		"text": "place1 or \"place1\" or place2 or \"place2\" <<<\"place1\", \"\"place1\"\", \"place2\", \"\"place2\"\">>>\nvalue1 or \"value1\" or value2 or \"value2\" <<<\"value1\", \"\"value1\"\", \"value2\", \"\"value2\"\">>>",
 		"distractors": "",
@@ -21,9 +21,7 @@
 					"value": "any"
 				}
 			],
-			"files": [
-				"file.js"
-			],
+			"files": [],
 			"opened": []
 		},
 		"bloomsObjectiveLevel": "1",

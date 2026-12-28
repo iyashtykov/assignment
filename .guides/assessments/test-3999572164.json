@@ -2,7 +2,7 @@
 	"source": {
 		"name": "advanced code test partial v1",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The script sends points only, without feedback (`send_partial`). Set `GRADE` in `code_tests/advanced_partial_v1.py`.\n\n- **Pass:** `GRADE = 100`.\n- **Partial:** as is, `GRADE = 50`.\n- **Fail:** `GRADE = 0`.",
 		"command": "python code_tests/advanced_partial_v1.py",
 		"timeoutSeconds": 40,
 		"metadata": {

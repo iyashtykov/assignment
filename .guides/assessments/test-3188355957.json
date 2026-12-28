@@ -2,7 +2,7 @@
 	"source": {
 		"name": "java style one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Checkstyle 8.24 checks `code_tests/javafolder/JavaClassStyleOk1.java`.\n\n- **Pass:** as is.\n- **Fail:** add `//comment` right after the last `}`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"java\",\"subtype\":\"style\",\"files\":[\"code_tests/javafolder/JavaClassStyleOk1.java\"],\"maxPoints\":100,\"timeout\":300,\"configFile\":\"\",\"checkStyleVersion\":\"8.24\"}",
 		"timeoutSeconds": 300,

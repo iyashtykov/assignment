@@ -2,7 +2,7 @@
 	"source": {
 		"name": "multichoice multiple response",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Select all correct options. No partial points.\n\n- **Pass:** both `correct answer` options.\n- **Fail:** any other selection.",
 		"multipleResponse": true,
 		"isRandomized": false,
 		"answers": [
@@ -47,9 +47,7 @@
 					"value": "any"
 				}
 			],
-			"files": [
-				"file.js"
-			],
+			"files": [],
 			"opened": []
 		},
 		"bloomsObjectiveLevel": "4",

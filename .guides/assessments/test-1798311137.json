@@ -2,7 +2,7 @@
 	"source": {
 		"name": "advanced code test simple",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The exit code of `code_tests/advanced_simple.py` decides the result.\n\n- **Pass:** as is, `exit(0)`.\n- **Fail:** change it to `exit(1)`.",
 		"command": "python code_tests/advanced_simple.py",
 		"timeoutSeconds": 19,
 		"metadata": {

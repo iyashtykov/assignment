@@ -2,7 +2,7 @@
 	"source": {
 		"name": "multichoice one response",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Select one option.\n\n- **Pass:** `correct answer`.\n- **Fail:** any other option.",
 		"multipleResponse": false,
 		"isRandomized": false,
 		"answers": [
@@ -47,9 +47,7 @@
 					"value": "any"
 				}
 			],
-			"files": [
-				"file.js"
-			],
+			"files": [],
 			"opened": []
 		},
 		"bloomsObjectiveLevel": "6",

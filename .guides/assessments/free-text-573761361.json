@@ -2,7 +2,7 @@
 	"source": {
 		"name": "free text with predefined rubrics (markdown + latex)",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The teacher grades it. The preview shows Markdown and LaTeX, e.g. `**bold** $x^2$`. Ready rubrics take off 10, 20 or 30 points.",
 		"metadata": {
 			"tags": [
 				{

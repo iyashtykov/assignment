@@ -2,7 +2,7 @@
 	"source": {
 		"name": "java junit one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "JUnit 4 checks `code_tests/javafolder/Calc.java`.\n\n- **Pass:** as is.\n- **Fail:** change `x1 + y1` to `x1 - y1` in `Calc.java`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"java\",\"subtype\":\"junit\",\"files\":[{\"filePath\":\"code_tests/javafolder/TestCalcOneCaseOk.java\",\"className\":\"TestCalcOneCaseOk\"}],\"maxPoints\":100,\"timeout\":300,\"wd\":\"\",\"sources\":\"\",\"libs\":\"\",\"testsources\":\"javafolder\",\"jUnitVersion\":\"4\",\"partialPoints\":false}",
 		"timeoutSeconds": 300,

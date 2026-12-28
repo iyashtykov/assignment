@@ -2,7 +2,7 @@
 	"source": {
 		"name": "advanced code test txt partial v2",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The script sends points and plain text feedback from `code_tests/read.txt`. Set `GRADE` in `code_tests/txt_partial_v2.py`.\n\n- **Pass:** `GRADE = 100`.\n- **Partial:** as is, `GRADE = 50`.\n- **Fail:** `GRADE = 0`.",
 		"command": "python code_tests/txt_partial_v2.py",
 		"timeoutSeconds": 40,
 		"metadata": {

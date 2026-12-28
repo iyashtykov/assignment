@@ -2,7 +2,7 @@
 	"source": {
 		"name": "standard code test inputs in output",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "`code_tests/inputcommands.py` must print the first two input lines.\n\n- **Pass:** as is.\n- **Fail:** uncomment the last `print`.",
 		"command": "python code_tests/inputcommands.py",
 		"preExecuteCommand": "sleep 1",
 		"options": {

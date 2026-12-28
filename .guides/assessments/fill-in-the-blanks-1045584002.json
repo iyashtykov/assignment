@@ -2,7 +2,7 @@
 	"source": {
 		"name": "fib regex",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Each blank is checked by a regular expression.\n\n- **Pass:** `color`, `50`, `test@gmail.com`, `begin here`, `the end`.\n- **Partial:** some of the values above.\n- **Fail:** `x` in every blank.",
 		"showValues": false,
 		"text": "color or colour - <<</colou?r/>>>\nfrom 1 to 100 - <<</^([1-9][0-9]?|100)$/>>>\ngmail check - <<</(\\W|^)[\\w.\\-]{0,25}@(gmail)\\.com(\\W|$)/>>>\nstart from word \"begin\" - <<</^begin/>>>\nends with word \"end\" - <<</end$/>>> ",
 		"distractors": "",
@@ -21,9 +21,7 @@
 					"value": "any"
 				}
 			],
-			"files": [
-				"file.js"
-			],
+			"files": [],
 			"opened": []
 		},
 		"bloomsObjectiveLevel": "1",

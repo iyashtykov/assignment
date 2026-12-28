@@ -2,7 +2,7 @@
 	"source": {
 		"name": "java junit partial points two classes",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "Two JUnit 4 classes, 20 tests. `TestCalcManyCasesFailed.java` expects wrong values on purpose.\n\n- **Pass:** fix the expected values in `TestCalcManyCasesFailed.java`.\n- **Partial:** as is, 14 of 20 tests (70%).\n- **Fail:** change `x1 + y1` to `x1 - y1` in `Calc.java`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"java\",\"subtype\":\"junit\",\"files\":[{\"filePath\":\"code_tests/javafolder/TestCalcManyCasesOk.java\",\"className\":\"TestCalcManyCasesOk\"},{\"filePath\":\"code_tests/javafolder/TestCalcManyCasesFailed.java\",\"className\":\"TestCalcManyCasesFailed\"}],\"maxPoints\":100,\"timeout\":300,\"wd\":\"\",\"sources\":\"\",\"libs\":\"\",\"testsources\":\"javafolder\",\"jUnitVersion\":\"4\",\"partialPoints\":true}",
 		"timeoutSeconds": 300,

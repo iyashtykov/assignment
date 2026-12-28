@@ -2,7 +2,7 @@
 	"source": {
 		"name": "ruby rspec one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "RSpec checks `code_tests/calculator.rb`.\n\n- **Pass:** as is.\n- **Fail:** change `one + two` to `one - two` in `calculator.rb`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"ruby\",\"subtype\":\"rspec\",\"files\":[\"code_tests/spec/calculator_ok_spec1.rb\"],\"maxPoints\":100,\"timeout\":300,\"partialPoints\":false}",
 		"timeoutSeconds": 300,

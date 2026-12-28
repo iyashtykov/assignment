@@ -2,7 +2,7 @@
 	"source": {
 		"name": "free text auto simple (plain text + latex)",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "The script compares the answer with one word.\n\n- **Pass:** `correct`.\n- **Fail:** any other text.",
 		"command": "python free_text_autograde/freetextauto_simple.py",
 		"timeoutSeconds": 40,
 		"metadata": {

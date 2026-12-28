@@ -2,7 +2,7 @@
 	"source": {
 		"name": "jshint one case ok",
 		"showName": true,
-		"instructions": "*Instructions here*",
+		"instructions": "JSHint checks `code_tests/js_file_jshint_ok.js`.\n\n- **Pass:** as is.\n- **Fail:** delete the first `{`.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
 		"codeEnvConfig": "{\"type\":\"javascript\",\"subtype\":\"jshint\",\"files\":[\"code_tests/js_file_jshint_ok.js\"],\"maxPoints\":100,\"timeout\":300}",
 		"timeoutSeconds": 300,
