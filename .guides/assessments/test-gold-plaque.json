@@ -1,0 +1,42 @@
+{
+	"source": {
+		"name": "A very gold plaque",
+		"showName": true,
+		"instructions": "The same, but the feedback is HTML, and it is GOLD. Set `GRADE` in `code_tests/gold_plaque.py`.\n\n- **Pass (TREMENDOUS):** `GRADE = 100`.\n- **Partial (not bad, not great):** as is, `GRADE = 50`.\n- **Fail (SAD!):** `GRADE = 0`.",
+		"command": "python code_tests/gold_plaque.py",
+		"timeoutSeconds": 40,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "advanced"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/gold_plaque.py",
+				"code_tests/reactions.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	},
+	"taskId": "test-gold-plaque",
+	"type": "test"
+}

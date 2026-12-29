@@ -1,0 +1,17 @@
+{
+	"id": "76a7a639-af63-5a99-8950-b72c02e0fb4c",
+	"title": "Very smart questions",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

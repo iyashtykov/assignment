@@ -1,0 +1,22 @@
+{
+	"id": "241a1b4f-cbaa-5fde-a4c3-a23a7bccbac8",
+	"title": "Artificial genius",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		},
+		{
+			"path": "rubrics/wall.py",
+			"panel": 0,
+			"action": "open"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

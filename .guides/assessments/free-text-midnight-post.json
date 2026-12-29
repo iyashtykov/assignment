@@ -1,0 +1,54 @@
+{
+	"source": {
+		"name": "The 3 AM post",
+		"showName": true,
+		"instructions": "It is 3 AM and your build has failed. Write a short post about it. The preview shows Markdown and LaTeX. The teacher grades it and can take off 10, 20 or 30 points.",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Free Text"
+				},
+				{
+					"name": "Content",
+					"value": "fib"
+				},
+				{
+					"name": "Programming Language",
+					"value": "any"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "2",
+		"learningObjectives": "learning",
+		"guidance": "The teacher decides. The teacher is very fair, a fantastic person.",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"previewType": "MARKDOWN",
+		"arePartialPointsAllowed": true,
+		"points": 100,
+		"rubrics": [
+			{
+				"id": "231c186f-e0e5-5678-8974-81fd7cb9d8ff",
+				"weight": 10,
+				"message": "### Not enough CAPITALS"
+			},
+			{
+				"id": "653adc0a-6ac9-5c3e-84ce-32590a4a5bc3",
+				"weight": 20,
+				"message": "**Nobody was blamed for the failed build. Weak!**"
+			},
+			{
+				"id": "be1d2a6b-dab3-52ac-b0ca-a5bdd9b9b72a",
+				"weight": 30,
+				"message": "*Low energy. SAD!*"
+			}
+		]
+	},
+	"taskId": "free-text-midnight-post",
+	"type": "free-text"
+}

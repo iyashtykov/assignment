@@ -1,0 +1,39 @@
+{
+	"source": {
+		"name": "The boardroom: YOU'RE FIRED!",
+		"showName": true,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Grade Book"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"rubrics": [
+			{
+				"id": "46444fd4-cf49-59ad-9a69-9dc6fdc7a714",
+				"weight": 5,
+				"message": "### Late to the boardroom"
+			},
+			{
+				"id": "20fb4d1e-47cb-53fe-beac-6580902fabda",
+				"weight": 15,
+				"message": "**The team had no plan. Bad deal!**"
+			},
+			{
+				"id": "4308b27a-1dd2-5aab-8790-eeafdea4b1e7",
+				"weight": 25,
+				"message": "*You're fired! Well, 25 points fired.*"
+			}
+		]
+	},
+	"taskId": "grade-book-boardroom",
+	"type": "grade-book"
+}

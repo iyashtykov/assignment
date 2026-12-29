@@ -1,0 +1,67 @@
+{
+	"source": {
+		"name": "The GREATEST slogan machine, maybe ever",
+		"showName": true,
+		"instructions": "`code_tests/slogan.py` reads a word and prints a slogan with it. In CAPITALS, because we are not whispering.\n\n- **Pass (TREMENDOUS):** as is.\n- **Fail (SAD!):** delete `.upper()`. Quiet slogans do not win.",
+		"command": "python code_tests/slogan.py",
+		"preExecuteCommand": "sleep 1",
+		"options": {
+			"timeout": 30,
+			"ignoreCase": false,
+			"ignoreWhitespaces": true,
+			"ignoreNewline": true,
+			"matchSubstring": false
+		},
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Standard Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "code test"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/slogan.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "2",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"showExpectedAnswerOption": {
+			"type": "Never"
+		},
+		"arePartialPointsAllowed": false,
+		"useMaximumScore": false,
+		"sequence": [
+			{
+				"arguments": "",
+				"input": "python",
+				"output": "MAKE PYTHON GREAT AGAIN",
+				"showFeedback": true,
+				"feedback": "WRONG! Python deserves a much louder slogan!"
+			},
+			{
+				"arguments": "",
+				"input": "unit tests",
+				"output": "MAKE UNIT TESTS GREAT AGAIN",
+				"showFeedback": true,
+				"feedback": "SAD! The unit tests are very disappointed in you!"
+			}
+		]
+	},
+	"taskId": "code-output-compare-slogan",
+	"type": "code-output-compare"
+}

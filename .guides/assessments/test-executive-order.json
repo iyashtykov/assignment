@@ -1,0 +1,42 @@
+{
+	"source": {
+		"name": "Executive order: LAW AND ORDER in the code",
+		"showName": true,
+		"instructions": "LAW AND ORDER in the code! pycodestyle checks `code_tests/executive_order.py`.\n\n- **Pass (TREMENDOUS):** as is, beautifully signed.\n- **Fail (SAD!):** add two spaces before `ORDER`.",
+		"command": "python /usr/share/codio/assessments/assessments.py",
+		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"style\",\"files\":[\"code_tests/executive_order.py\"],\"maxPoints\":100,\"timeout\":300}",
+		"timeoutSeconds": 300,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "python style"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/executive_order.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "3",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": false,
+		"useMaximumScore": false
+	},
+	"taskId": "test-executive-order",
+	"type": "test"
+}

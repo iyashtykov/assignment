@@ -1,0 +1,70 @@
+{
+	"source": {
+		"name": "True or FAKE NEWS?",
+		"showName": true,
+		"instructions": "What did Donald Trump really do? Select all true options. Each option left in the right state gives 20%.\n\n- **Pass (TREMENDOUS):** Home Alone 2, The Apprentice, WWE Hall of Fame.\n- **Partial (not bad, not great):** only one or two of them.\n- **Fail (SAD!):** only Eurovision and the Linux kernel (0%).",
+		"multipleResponse": true,
+		"isRandomized": true,
+		"answers": [
+			{
+				"_id": "7c9947d1-0d4e-522d-bb07-d069c984f286",
+				"correct": true,
+				"answer": "Appeared in Home Alone 2"
+			},
+			{
+				"_id": "928a0978-b2f8-5641-b7ee-bffb789b2406",
+				"correct": true,
+				"answer": "Hosted The Apprentice"
+			},
+			{
+				"_id": "282c0abb-61f4-56a9-90bf-48708bcd3d7c",
+				"correct": true,
+				"answer": "Entered the WWE Hall of Fame"
+			},
+			{
+				"_id": "50659c51-f5e0-590e-95d4-b98b6498b8e7",
+				"correct": false,
+				"answer": "Won Eurovision"
+			},
+			{
+				"_id": "80f17a26-4b24-5acf-a8cf-0f48c6c800ee",
+				"correct": false,
+				"answer": "Wrote the Linux kernel"
+			}
+		],
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Multiple Choice"
+				},
+				{
+					"name": "Content",
+					"value": "content"
+				},
+				{
+					"name": "Programming Language",
+					"value": "language"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**True:** Home Alone 2 (1992), The Apprentice, WWE Hall of Fame (2013).\n\n**FAKE NEWS:** Eurovision and the Linux kernel. So far!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"points": 100,
+		"incorrectPoints": 0,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	},
+	"taskId": "multiple-choice-true-or-fake",
+	"type": "multiple-choice"
+}

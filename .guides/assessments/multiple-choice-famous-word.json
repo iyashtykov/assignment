@@ -1,0 +1,70 @@
+{
+	"source": {
+		"name": "I know words, I have the best words",
+		"showName": true,
+		"instructions": "I know words, you know words. Which one appeared in a late-night tweet in May 2017 and confused the whole planet?\n\n- **Pass (TREMENDOUS):** `covfefe`.\n- **Fail (SAD!):** any other word.",
+		"multipleResponse": false,
+		"isRandomized": false,
+		"answers": [
+			{
+				"_id": "345af1c3-9cdc-55c2-b64d-b2d6a5da0ae9",
+				"correct": true,
+				"answer": "covfefe"
+			},
+			{
+				"_id": "edd534b6-516b-577e-9fcf-9789df2c5527",
+				"correct": false,
+				"answer": "kubernetes"
+			},
+			{
+				"_id": "395fd8f8-d5c0-5918-822c-cb4757729c76",
+				"correct": false,
+				"answer": "segfault"
+			},
+			{
+				"_id": "4f0632d0-3a36-54e5-9303-78f7c3600328",
+				"correct": false,
+				"answer": "lorem ipsum"
+			},
+			{
+				"_id": "de5b5e1c-b2d4-5d49-b3a7-1436b6fe5ddc",
+				"correct": false,
+				"answer": "undefined"
+			}
+		],
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Multiple Choice"
+				},
+				{
+					"name": "Content",
+					"value": "multi"
+				},
+				{
+					"name": "Programming Language",
+					"value": "any"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "6",
+		"learningObjectives": "learning",
+		"guidance": "**covfefe:** TREMENDOUS, you know the best words!\n\n**Anything else:** WRONG! The tweet is from May 31, 2017.",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"points": 100,
+		"incorrectPoints": 0,
+		"arePartialPointsAllowed": false,
+		"useMaximumScore": false
+	},
+	"taskId": "multiple-choice-famous-word",
+	"type": "multiple-choice"
+}

@@ -1,0 +1,88 @@
+{
+	"source": {
+		"name": "Crowd size: HUGE, believe me",
+		"showName": true,
+		"instructions": "`code_tests/crowd_size.py` must count the people, one argument is one person. We want the REAL number. It will be huge anyway.\n\n- **Pass (TREMENDOUS):** uncomment `total = len(sys.argv) - 1`.\n- **Partial (not bad, not great):** as is, 2 of 5 crowds (40%).\n- **Fail (SAD!):** set `total = 1000000`. Nobody believes it.",
+		"command": "python code_tests/crowd_size.py",
+		"preExecuteCommand": "",
+		"options": {
+			"timeout": 30,
+			"ignoreCase": false,
+			"ignoreWhitespaces": true,
+			"ignoreNewline": true,
+			"matchSubstring": false
+		},
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Standard Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "code test"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/crowd_size.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"sequence": [
+			{
+				"arguments": "farmer builder golfer caddie",
+				"input": "",
+				"output": "Crowd: 4. The biggest ever!",
+				"showFeedback": true,
+				"feedback": "FAKE COUNT! Go back and count the people again!"
+			},
+			{
+				"arguments": "one two three",
+				"input": "",
+				"output": "Crowd: 3. The biggest ever!",
+				"showFeedback": true,
+				"feedback": "FAKE COUNT! Go back and count the people again!"
+			},
+			{
+				"arguments": "coder tester designer manager",
+				"input": "",
+				"output": "Crowd: 4. The biggest ever!",
+				"showFeedback": true,
+				"feedback": "FAKE COUNT! Go back and count the people again!"
+			},
+			{
+				"arguments": "intern",
+				"input": "",
+				"output": "Crowd: 1. The biggest ever!",
+				"showFeedback": true,
+				"feedback": "FAKE COUNT! Go back and count the people again!"
+			},
+			{
+				"arguments": "a b c d e",
+				"input": "",
+				"output": "Crowd: 5. The biggest ever!",
+				"showFeedback": true,
+				"feedback": "FAKE COUNT! Go back and count the people again!"
+			}
+		]
+	},
+	"taskId": "code-output-compare-crowd-size",
+	"type": "code-output-compare"
+}

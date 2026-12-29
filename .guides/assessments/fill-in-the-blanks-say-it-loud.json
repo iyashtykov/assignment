@@ -1,0 +1,73 @@
+{
+	"source": {
+		"name": "Say it LOUD, say it YUGE",
+		"showName": true,
+		"instructions": "Type the values. Regular expressions check them, very tough, nobody gets past them.\n\n- **Pass (TREMENDOUS):** `yuge`, `100`, `Sad!`.\n- **Partial (not bad, not great):** some of the values above.\n- **Fail (SAD!):** `x` in every blank. Lazy!",
+		"showValues": false,
+		"text": "very big, with \"y\" or \"h\" - <<</^([Yy]uge|[Hh]uge|YUGE|HUGE)$/>>>\napproval rating, from 1 to 100 - <<</^([1-9][0-9]?|100)$/>>>\nany reaction that ends with \"!\" - <<</!$/>>> ",
+		"distractors": "",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Fill in the Blanks"
+				},
+				{
+					"name": "Content",
+					"value": "fib"
+				},
+				{
+					"name": "Programming Language",
+					"value": "any"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"tokens": {
+			"blank": [
+				{
+					"type": "regEx",
+					"value": "/^([Yy]uge|[Hh]uge|YUGE|HUGE)$/"
+				},
+				{
+					"type": "regEx",
+					"value": "/^([1-9][0-9]?|100)$/"
+				},
+				{
+					"type": "regEx",
+					"value": "/!$/"
+				}
+			],
+			"text": [
+				"very big, with \"y\" or \"h\" - ",
+				0,
+				"\napproval rating, from 1 to 100 - ",
+				0,
+				"\nany reaction that ends with \"!\" - ",
+				0,
+				" "
+			],
+			"regexPositions": [
+				0,
+				1,
+				2
+			]
+		}
+	},
+	"taskId": "fill-in-the-blanks-say-it-loud",
+	"type": "fill-in-the-blanks"
+}

@@ -1,0 +1,44 @@
+{
+	"source": {
+		"name": "Big, beautiful unit tests",
+		"showName": true,
+		"instructions": "Python unit tests check tariffs, walls and golf in `code_tests/big_numbers.py`. Somebody forgot to make the wall 10 feet higher.\n\n- **Pass (TREMENDOUS):** return `height + 10` in `ten_feet_higher`.\n- **Partial (not bad, not great):** as is, 3 of 4 tests (75%).\n- **Fail (SAD!):** add a line `oops(` to `big_numbers.py`.",
+		"command": "python /usr/share/codio/assessments/assessments.py",
+		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"unittest\",\"files\":[\"code_tests/test_big_numbers.py\"],\"maxPoints\":100,\"timeout\":300,\"executable\":\"python\",\"pythonwd\":\"\",\"partialPoints\":true}",
+		"timeoutSeconds": 300,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "python utest"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/__init__.py",
+				"code_tests/big_numbers.py",
+				"code_tests/test_big_numbers.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	},
+	"taskId": "test-big-numbers",
+	"type": "test"
+}

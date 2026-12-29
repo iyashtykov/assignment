@@ -1,0 +1,20 @@
+{
+	"type": "splice",
+	"taskId": "splice-deal-or-no-deal",
+	"source": {
+		"name": "The best SPLICE deal",
+		"showName": true,
+		"instructions": "An external page with three buttons. You choose the score yourself, the best negotiation ever!\n\n- **Pass (TREMENDOUS):** `100%`.\n- **Partial (not bad, not great):** `50%`.\n- **Fail (SAD!):** `0%`. Who does that?",
+		"url": "https://iyashtykov.github.io/assignment/splice/",
+		"metadata": {
+			"tags": [],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	}
+}

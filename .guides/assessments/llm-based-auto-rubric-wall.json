@@ -1,0 +1,63 @@
+{
+	"type": "llm-based-auto-rubric",
+	"taskId": "llm-based-auto-rubric-wall",
+	"source": {
+		"name": "BUILD THE WALL (in Python)",
+		"showName": true,
+		"instructions": "Write a Python program that prints a wall: 3 rows, 10 `#` bricks in each. Use `rubrics/wall.py`.",
+		"metadata": {
+			"tags": [],
+			"files": [
+				"rubrics/wall.py"
+			],
+			"opened": [
+				{
+					"type": "file",
+					"panelNumber": 0,
+					"content": "rubrics/wall.py"
+				}
+			]
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"guidance": "LLM verdicts can differ between runs. RIGGED! Edit `rubrics/wall.py`:\n\n- **Pass (TREMENDOUS):** as is.\n- **Partial (not bad, not great):** delete the comment.\n- **Fail (SAD!):** replace the code with `x=1;print( \"no wall\" )`.",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"rubrics": [
+			{
+				"id": "1",
+				"title": "Code Style",
+				"description": "The code follows PEP 8: clear names, consistent quotes and proper spacing around operators.",
+				"points": 25
+			},
+			{
+				"id": "2",
+				"title": "Loop",
+				"description": "The code uses a correctly indented loop, or an equally clear way, to repeat the row.",
+				"points": 25
+			},
+			{
+				"id": "3",
+				"title": "Code Comments",
+				"description": "The code has a meaningful comment that explains what the program does.",
+				"points": 25
+			},
+			{
+				"id": "4",
+				"title": "Program Output",
+				"description": "The program prints exactly 3 lines with 10 # characters in each.",
+				"points": 25
+			}
+		],
+		"solutions": [
+			{
+				"path": "rubrics/wall.py",
+				"content": "#!/usr/bin/env python\n\nROWS = 3\nBRICKS = 10\n\n# Print a beautiful wall: one line of bricks for each row\nfor _ in range(ROWS):\n    print(\"#\" * BRICKS)\n"
+			}
+		]
+	}
+}

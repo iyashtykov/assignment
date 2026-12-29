@@ -1,0 +1,17 @@
+{
+	"id": "058ac881-5fef-54aa-9a2c-b7d264d3f908",
+	"title": "The art of the code",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

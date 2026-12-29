@@ -1,0 +1,38 @@
+{
+	"type": "llm-free-text-auto",
+	"taskId": "llm-free-text-auto-comeback",
+	"source": {
+		"name": "The greatest comeback in history",
+		"showName": true,
+		"instructions": "Two US presidents won terms that were not in a row. Who are they, and which president numbers do they have?",
+		"metadata": {
+			"tags": [],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"guidance": "LLM verdicts can differ between runs. RIGGED! Sample answers:\n\n- **Pass (TREMENDOUS):** Grover Cleveland was the 22nd and the 24th president. Donald Trump is the 45th and the 47th president.\n- **Partial (not bad, not great):** Donald Trump, 45th and 47th.\n- **Fail (SAD!):** Nobody has ever done it.",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"previewType": "NONE",
+		"points": 100,
+		"rubrics": [
+			{
+				"id": "criterion_1",
+				"title": "Grover Cleveland",
+				"description": "The student names Grover Cleveland as the 22nd and the 24th president.",
+				"points": 50
+			},
+			{
+				"id": "criterion_2",
+				"title": "Donald Trump",
+				"description": "The student names Donald Trump as the 45th and the 47th president.",
+				"points": 50
+			}
+		],
+		"referenceAnswer": "Grover Cleveland was the 22nd and the 24th president. Donald Trump is the 45th and the 47th president."
+	}
+}

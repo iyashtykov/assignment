@@ -1,0 +1,43 @@
+{
+	"source": {
+		"name": "The most beautiful speech",
+		"showName": true,
+		"instructions": "Praise your code in one sentence. The script gives 25 points for each: a big word (great, huge, best, tremendous), a word in CAPITALS, \"believe me\", an exclamation mark.\n\n- **Pass (TREMENDOUS):** `This is a TREMENDOUS loop, the best loop, believe me!`\n- **Partial (not bad, not great):** `This code is great!` (50%)\n- **Fail (SAD!):** `The code is fine.` Low energy.",
+		"command": "python free_text_autograde/speech.py",
+		"timeoutSeconds": 40,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Free Text Autograde"
+				},
+				{
+					"name": "Content",
+					"value": "free auto partial v2"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"free_text_autograde/speech.py",
+				"code_tests/reactions.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"arePartialPointsAllowed": true,
+		"previewType": "MARKDOWN",
+		"points": 100,
+		"useMaximumScore": false
+	},
+	"taskId": "free-text-auto-speech",
+	"type": "free-text-auto"
+}

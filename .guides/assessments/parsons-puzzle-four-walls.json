@@ -1,0 +1,39 @@
+{
+	"source": {
+		"name": "Four big, beautiful walls",
+		"showName": true,
+		"instructions": "<p>One wall is good, four walls are a building. Order the lines so that the turtle draws the square shown below. The turtle will pay for it!</p><p><strong>Pass (TREMENDOUS):</strong></p><pre>REPEAT 4 TIMES\n  forward(100)\n  left(90)\nENDREPEAT</pre><p><strong>Fail (SAD!):</strong> swap <code>forward(100)</code> and <code>left(90)</code>.</p>",
+		"initial": "REPEAT 4 TIMES\n  forward(100)\n  left(90)\nENDREPEAT\n            ",
+		"options": "{\"max_wrong_lines\":1,\"turtleModelCode\":\"modelTurtle.forward(100)\\nmodelTurtle.left(90)\\nmodelTurtle.forward(100)\\nmodelTurtle.left(90)\\nmodelTurtle.forward(100)\\nmodelTurtle.left(90)\\nmodelTurtle.forward(100)\\nmodelTurtle.left(90)\",\"executable_code\":\"for i in range(0,4):\\nmyTurtle.forward(100)\\nmyTurtle.left(90)\\npass\",\"programmingLang\":\"pseudo\"}",
+		"grader": "5",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Parsons Puzzle"
+				},
+				{
+					"name": "Content",
+					"value": "parsons"
+				},
+				{
+					"name": "Programming Language",
+					"value": "parsons"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "5",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"useMaximumScore": false
+	},
+	"taskId": "parsons-puzzle-four-walls",
+	"type": "parsons-puzzle"
+}

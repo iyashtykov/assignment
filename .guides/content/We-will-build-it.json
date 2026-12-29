@@ -1,0 +1,17 @@
+{
+	"id": "d5005b17-5823-5194-9308-0daf0818a2f7",
+	"title": "We will build it",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

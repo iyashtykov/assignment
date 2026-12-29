@@ -1,0 +1,17 @@
+{
+	"id": "3cbb0167-b296-541f-a6cb-076ab5690aa7",
+	"title": "Welcome, winners!",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

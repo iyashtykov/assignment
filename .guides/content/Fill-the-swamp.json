@@ -1,0 +1,17 @@
+{
+	"id": "572ad992-268f-5310-9eed-2fd981772931",
+	"title": "Fill the blanks",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

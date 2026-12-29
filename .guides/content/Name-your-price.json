@@ -1,0 +1,17 @@
+{
+	"id": "86d31d03-0208-5f29-9c6d-6223f20c8752",
+	"title": "Name your price",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

@@ -1,0 +1,17 @@
+{
+	"id": "87126441-5ed1-5922-9f7a-02eb27fbda0d",
+	"title": "Tremendous output",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

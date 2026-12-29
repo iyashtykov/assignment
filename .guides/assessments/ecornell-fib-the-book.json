@@ -1,0 +1,54 @@
+{
+	"type": "ecornell-fib",
+	"taskId": "ecornell-fib-the-book",
+	"source": {
+		"name": "The best eFib about the best book",
+		"showName": true,
+		"instructions": "A very famous business book. Merge, Code and 2049 are the sequel nobody asked for. This one is an eFib.\n\n- **Pass (TREMENDOUS):** `Art`, `Deal`, `1987`.\n- **Partial (not bad, not great):** one or two wrong values.\n- **Fail (SAD!):** `Code`, `Merge`, `2049`.",
+		"showValues": true,
+		"text": "The <<<Art>>> of the <<<Deal>>> came out in <<<1987>>>.",
+		"distractors": "Merge\nCode\n2049",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "eCornell Fill in the Blanks"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "",
+		"learningObjectives": "",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"forceScoreShow": true,
+		"highlightCorrectAnswers": true,
+		"tokens": {
+			"blank": [
+				"Art",
+				"Deal",
+				"1987"
+			],
+			"text": [
+				"The ",
+				0,
+				" of the ",
+				0,
+				" came out in ",
+				0,
+				"."
+			],
+			"regexPositions": []
+		}
+	}
+}

@@ -1,0 +1,42 @@
+{
+	"source": {
+		"name": "My approval rating (the best rating)",
+		"showName": true,
+		"instructions": "You choose your own rating. The best system! The script sends points and Markdown feedback. Set `GRADE` in `code_tests/approval_rating.py`.\n\n- **Pass (TREMENDOUS):** `GRADE = 100`.\n- **Partial (not bad, not great):** as is, `GRADE = 50`.\n- **Fail (SAD!):** `GRADE = 0`.",
+		"command": "python code_tests/approval_rating.py",
+		"timeoutSeconds": 40,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "advanced"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"code_tests/approval_rating.py",
+				"code_tests/reactions.py"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false
+	},
+	"taskId": "test-approval-rating",
+	"type": "test"
+}

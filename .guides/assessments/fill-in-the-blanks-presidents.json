@@ -1,0 +1,60 @@
+{
+	"source": {
+		"name": "45, 47 and the other guy",
+		"showName": true,
+		"instructions": "Great numbers, historic numbers. Put them in order. 44 and 48 are in the list to trick you. Very nasty!\n\n- **Pass (TREMENDOUS):** `45`, `47`, `46`.\n- **Partial (not bad, not great):** one or two wrong numbers.\n- **Fail (SAD!):** `47`, `46`, `45`.",
+		"showValues": true,
+		"text": "Donald Trump was president number <<<45>>> and came back as number <<<47>>>. The one in between was number <<<46>>>.",
+		"distractors": "44\n48",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Fill in the Blanks"
+				},
+				{
+					"name": "Content",
+					"value": "fib"
+				},
+				{
+					"name": "Programming Language",
+					"value": "any"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"showExpectedAnswerOption": {
+			"type": "Always"
+		},
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"tokens": {
+			"blank": [
+				"45",
+				"47",
+				"46"
+			],
+			"text": [
+				"Donald Trump was president number ",
+				0,
+				" and came back as number ",
+				0,
+				". The one in between was number ",
+				0,
+				"."
+			],
+			"regexPositions": []
+		}
+	},
+	"taskId": "fill-in-the-blanks-presidents",
+	"type": "fill-in-the-blanks"
+}

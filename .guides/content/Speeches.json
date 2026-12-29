@@ -1,0 +1,17 @@
+{
+	"id": "964e9eaf-4348-5ba7-8163-e80c457dbf73",
+	"title": "Speeches and the boardroom",
+	"files": [
+		{
+			"path": "#tabs",
+			"action": "close"
+		}
+	],
+	"layout": "2-panels-tree",
+	"path": [],
+	"type": "page",
+	"contentType": "markdown",
+	"teacherOnly": false,
+	"closeTerminalSession": true,
+	"learningObjectives": ""
+}

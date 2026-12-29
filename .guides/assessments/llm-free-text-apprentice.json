@@ -1,0 +1,73 @@
+{
+	"type": "llm-free-text",
+	"taskId": "llm-free-text-apprentice",
+	"source": {
+		"name": "The Apprentice: tremendous ratings",
+		"showName": true,
+		"instructions": "What was the TV show The Apprentice about, and who was its original host?\nWhich two words did the host say to the losing contestant?",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Content",
+					"value": "llm"
+				},
+				{
+					"name": "Programming Language",
+					"value": "llm"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "llm",
+		"guidance": "LLM verdicts can differ between runs. RIGGED! Sample answers:\n\n- **Pass (TREMENDOUS):** The Apprentice is a reality TV show where contestants compete for a job in the host's company. Donald Trump was the original host. He told the losing contestant: You're fired!\n- **Partial (not bad, not great):** Donald Trump was the host.\n- **Fail (SAD!):** It is a cooking show, and the host said \"Bon appetit\".",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"previewType": "NONE",
+		"points": 100,
+		"referenceAnswer": "The Apprentice is a reality TV show where contestants compete for a job in the host's company. Donald Trump was the original host. He told the losing contestant: You're fired!",
+		"showPreliminaryAiFeedback": true,
+		"rubrics": [
+			{
+				"id": "show_and_host",
+				"title": "Show and host",
+				"description": "The student says that contestants competed for a job in the host's company and that Donald Trump was the original host.",
+				"points": 60,
+				"keyPoints": [
+					"contestants compete for a job",
+					"Donald Trump was the original host"
+				],
+				"synonyms": {
+					"contestants compete for a job": [
+						"business competition",
+						"candidates compete for a contract"
+					]
+				},
+				"misconceptions": [
+					"it was a cooking show",
+					"it was a talent show for singers"
+				]
+			},
+			{
+				"id": "catchphrase",
+				"title": "Catchphrase",
+				"description": "The student gives the phrase You're fired.",
+				"points": 40,
+				"keyPoints": [
+					"You're fired"
+				],
+				"synonyms": {
+					"You're fired": [
+						"You are fired"
+					]
+				},
+				"misconceptions": [
+					"the phrase was You're hired"
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,39 @@
+{
+	"source": {
+		"name": "You're hired! Or fired!",
+		"showName": true,
+		"instructions": "<p>Build the boardroom function: great people are hired, the others are fired. One line is a trick. Do not fall for it!</p><p><strong>Pass (TREMENDOUS):</strong></p><pre>def boardroom(is_great):\n  if is_great:\n    return \"HIRED\"\n  return \"FIRED\"</pre><p><strong>Fail (SAD!):</strong> use the extra line <code>return \"COVFEFE\"</code>.</p>",
+		"initial": "def boardroom(is_great):\n  if is_great:\n    return \"HIRED\"\n  return \"FIRED\"\n  return \"COVFEFE\" #distractor\n            ",
+		"options": "{\"trashId\":\"sortableTrash\",\"max_wrong_lines\":1}",
+		"grader": "1",
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Parsons Puzzle"
+				},
+				{
+					"name": "Content",
+					"value": "parsons"
+				},
+				{
+					"name": "Programming Language",
+					"value": "parsons"
+				}
+			],
+			"files": [],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "1",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"useMaximumScore": false
+	},
+	"taskId": "parsons-puzzle-hired-or-fired",
+	"type": "parsons-puzzle"
+}

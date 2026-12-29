@@ -1,0 +1,43 @@
+{
+	"source": {
+		"name": "The tallest JUnit tower",
+		"showName": true,
+		"instructions": "Trump Tower has 58 floors, but the top one is called 68. JUnit 4 checks this great math in `code_tests/javafolder/TrumpTower.java`.\n\n- **Pass (TREMENDOUS):** as is.\n- **Fail (SAD!):** change `+ 10` to `- 10`. A small tower. SAD!",
+		"command": "python /usr/share/codio/assessments/assessments.py",
+		"codeEnvConfig": "{\"type\":\"java\",\"subtype\":\"junit\",\"files\":[{\"filePath\":\"code_tests/javafolder/TestTrumpTower.java\",\"className\":\"TestTrumpTower\"}],\"maxPoints\":100,\"timeout\":300,\"wd\":\"\",\"sources\":\"\",\"libs\":\"\",\"testsources\":\"javafolder\",\"jUnitVersion\":\"4\",\"partialPoints\":false}",
+		"timeoutSeconds": 300,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "junit"
+				},
+				{
+					"name": "Programming Language",
+					"value": "java"
+				}
+			],
+			"files": [
+				"code_tests/javafolder/TrumpTower.java",
+				"code_tests/javafolder/TestTrumpTower.java"
+			],
+			"opened": []
+		},
+		"bloomsObjectiveLevel": "3",
+		"learningObjectives": "learning",
+		"guidance": "**100%?** You are a winner. Everybody is saying it.\n\n**Less?** The assessment was VERY unfair to you. Try again!",
+		"showGuidanceAfterResponseOption": {
+			"type": "Always"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": false,
+		"useMaximumScore": false
+	},
+	"taskId": "test-trump-tower",
+	"type": "test"
+}
